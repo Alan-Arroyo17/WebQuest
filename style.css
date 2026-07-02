@@ -256,3 +256,179 @@ button:hover{
 
     background:#161B22;
 }
+
+
+/* ==========================
+   TABLETS (1024px)
+========================== */
+@media screen and (max-width:1024px){
+
+    .contenedor{
+        width:95%;
+    }
+
+    header{
+        padding:70px 20px;
+    }
+
+    header h1{
+        font-size:48px;
+    }
+
+    header h2{
+        font-size:22px;
+    }
+
+    .card{
+        padding:30px;
+    }
+
+}
+
+/* ==========================
+   TABLETS PEQUEÑAS (768px)
+========================== */
+@media screen and (max-width:768px){
+
+    nav{
+        position:relative;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    nav li{
+        width:50%;
+    }
+
+    nav a{
+        text-align:center;
+        padding:15px;
+        border-bottom:1px solid #30363D;
+        border-right:1px solid #30363D;
+    }
+
+    header{
+        padding:60px 15px;
+    }
+
+    header h1{
+        font-size:40px;
+    }
+
+    header h2{
+        font-size:20px;
+    }
+
+    .card{
+        padding:25px;
+        margin:25px 0;
+    }
+
+    table{
+        font-size:14px;
+    }
+
+}
+
+/* ==========================
+   CELULARES (600px)
+========================== */
+@media screen and (max-width:600px){
+
+    body{
+        font-size:15px;
+    }
+
+    header{
+        padding:50px 15px;
+    }
+
+    header h1{
+        font-size:32px;
+        line-height:1.2;
+    }
+
+    header h2{
+        font-size:17px;
+    }
+
+    nav ul{
+        flex-direction:column;
+    }
+
+    nav li{
+        width:100%;
+    }
+
+    nav a{
+        border-right:none;
+    }
+
+    .contenedor{
+        width:95%;
+    }
+
+    .card{
+        padding:20px;
+        border-radius:12px;
+    }
+
+    .card h2{
+        font-size:24px;
+    }
+
+    .card h3{
+        font-size:20px;
+    }
+
+    ul,
+    ol{
+        margin-left:20px;
+    }
+
+    table{
+        display:block;
+        overflow-x:auto;
+        white-space:nowrap;
+    }
+
+}
+
+/* ==========================
+   CELULARES PEQUEÑOS (400px)
+========================== */
+@media screen and (max-width:400px){
+
+    header h1{
+        font-size:26px;
+    }
+
+    header h2{
+        font-size:15px;
+    }
+
+    .card{
+        padding:15px;
+    }
+
+    .card h2{
+        font-size:22px;
+    }
+
+    .card h3{
+        font-size:18px;
+    }
+
+    p,
+    li{
+        font-size:14px;
+    }
+
+    table{
+        font-size:12px;
+    }
+
+}
